@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 23 23">
+<!-- Lucide BatteryCharging. License in Lucide-LICENSE.txt -->
+<defs><linearGradient id="batteryBg" x1="0.235" y1="0" x2="0.765" y2="1"><stop stop-color="#24b96b"/><stop offset="1" stop-color="#24b96b"/></linearGradient><linearGradient id="batteryShade" x1="0.235" y1="0" x2="0.765" y2="1"><stop stop-color="white" stop-opacity=".28"/><stop offset=".6" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="black" stop-opacity=".07"/></linearGradient></defs>
+<rect width="23" height="23" rx="6.55" fill="url(#batteryBg)"/><rect width="23" height="23" rx="6.55" fill="url(#batteryShade)"/>
+<svg aria-hidden="true" x="4" y="4" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m11 7-3 5h4l-3 5"/><path d="M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935"/><path d="M22 14v-4"/><path d="M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936"/></svg></svg>

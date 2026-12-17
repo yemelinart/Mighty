@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7faff">
+<meta name="color-scheme" content="light">
+<meta name="description" content="Следите за нагрузкой, находите большие файлы, управляйте зарядом и окнами. 16 бесплатных инструментов для Mac с Apple silicon и Intel.">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Mighty для Mac — 16 инструментов для macOS</title>
+<link rel="canonical" href="https://yemelinart.github.io/Mighty/ru.html">
+<link rel="alternate" hreflang="en" href="https://yemelinart.github.io/Mighty/">
+<link rel="alternate" hreflang="ru" href="https://yemelinart.github.io/Mighty/ru.html">
+<link rel="alternate" hreflang="x-default" href="https://yemelinart.github.io/Mighty/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="mighty.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mighty">
+<meta property="og:title" content="Mighty для Mac — 16 инструментов для macOS">
+<meta property="og:description" content="Следите за нагрузкой, находите большие файлы, управляйте зарядом и окнами. 16 бесплатных инструментов для Mac с Apple silicon и Intel.">
+<meta property="og:url" content="https://yemelinart.github.io/Mighty/ru.html">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://yemelinart.github.io/Mighty/social-ru.png">
+<meta property="og:image:alt" content="Mighty для Mac — 16 инструментов для macOS">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mighty","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"0.9.2 beta","url":"https://yemelinart.github.io/Mighty/ru.html","image":"https://yemelinart.github.io/Mighty/social.png","screenshot":"https://yemelinart.github.io/Mighty/dashboard.webp","description":"Следите за нагрузкой, находите большие файлы, управляйте зарядом и окнами. 16 бесплатных инструментов для Mac с Apple silicon и Intel.","author":{"@type":"Person","name":"Sergey Yemelin"},"downloadUrl":"https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-0.9.2-macOS-universal.dmg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Обзор","Процессор и графика","Память","Охлаждение","Сеть","Bluetooth","Батарея","AI-инструменты","Диски","Уход за Mac","Приложения","Тесты","Строка меню","Дисплеи","Окна","Буфер обмена"]}</script>
+
+<link rel="stylesheet" href="site.css">
+<script defer src="notebook.js"></script>
+<script defer src="site.js"></script>
+</head>
+<body>
+<a class="skip" href="#tools">Перейти к инструментам</a>
+<header id="topbar">
+ <div class="wrap bar">
+ <a class="brand" href="#home" aria-label="Mighty, главная"><span class="logo-art"><img src="mighty.png" width="50" height="50" alt=""></span>Mighty</a>
+ <nav class="desktop-nav" aria-label="Главное меню"><a href="#home" data-section="home">Главная</a><a href="#tools" data-section="tools">Возможности</a><a href="#dashboard" data-section="dashboard">Экскурсия</a><a href="#install" data-section="install">Установка</a></nav>
+ <div class="bar-actions">
+ <a class="locale" data-lang="en" href="index.html" lang="en" hreflang="en" title="English" aria-label="English"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>EN</a>
+ <a class="github" href="https://github.com/yemelinart/Mighty" aria-label="GitHub" title="GitHub"><svg class="icon " viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.37-.93-.9-1.17-.9-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.23 1.87.87 2.33.66.07-.51.28-.86.51-1.06-1.78-.2-3.65-.89-3.65-3.96 0-.88.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.13 0 0 .67-.22 2.2.82A7.64 7.64 0 0 1 8 3.85c.68 0 1.37.09 2.01.27 1.53-1.04 2.2-.82 2.2-.82.43 1.11.16 1.93.08 2.13.51.56.82 1.27.82 2.15 0 3.08-1.88 3.76-3.67 3.96.29.25.55.74.55 1.49v2.18c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg></a>
+ <a class="button black" href="#install">Скачать <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+ <button class="hamburger" hidden type="button" aria-label="Меню" aria-expanded="false" aria-controls="small-nav"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"/><path d="M4 12h16"/><path d="M4 19h16"/></svg><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button>
+ </div></div>
+ <nav id="small-nav" hidden aria-label="Разделы сайта"><a href="#home" data-section="home">Главная</a><a href="#tools" data-section="tools">Возможности</a><a href="#dashboard" data-section="dashboard">Экскурсия</a><a href="#install" data-section="install">Установка</a><a href="https://github.com/yemelinart/Mighty">GitHub <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></nav>
+ <div class="scroll-progress"></div>
+</header>
+<main>
+<section id="home" class="hero" aria-labelledby="headline">
+ <div class="hero-air"></div><div class="dots"></div>
+ <div class="wrap intro">
+   <div class="hero-copy">
+     <a class="release-link" href="https://github.com/yemelinart/Mighty/releases/tag/v0.9.2"><span class="status-light"></span> Mighty 0.9.2 <span class="sep">·</span> Бета для macOS <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a>
+     <h1 id="headline">Ваш Mac<br><em>изнутри.</em></h1>
+     <p>Следите за нагрузкой, освобождайте место на диске и расставляйте окна. 16 инструментов для Mac в одном приложении.</p>
+     <div class="hero-actions"><a class="button primary" href="#install"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg>Скачать для Mac</a><a class="more" href="#tools">Все 16 функций<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a></div>
+     <div class="compat">Бесплатно <span></span> Apple silicon и Intel</div>
+   </div>
+   <figure class="stage" aria-label="Интерактивная модель с примером показаний" data-view="home">
+    <div class="scene">
+     <img id="poster" alt="Модель MacBook в Mighty, вид с клавиатурой" src="model-home.webp" width="1800" height="1360" fetchpriority="high">
+     <div id="stage-slot"></div>
+     <div class="stats" hidden><button class="stat stat-cpu" type="button" data-pose="cpu" aria-label="Посмотреть на модели — CPU, 28%"><span class="stat-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>CPU</span><strong>28<span>%</span></strong><svg class="spark" viewBox="0 0 128 25" fill="none" aria-hidden="true"><defs><linearGradient id="glow" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="currentColor" stop-opacity=".25"/><stop offset="1" stop-color="currentColor" stop-opacity=".015"/></linearGradient></defs><path d="M1 18 11 15 19 18 27 13 35 14 42 6 50 19 57 13 66 15 77 3 85 14 94 12 101 17 111 10 119 12 127 6V25H1" fill="url(#glow)"/><path d="M1 18 11 15 19 18 27 13 35 14 42 6 50 19 57 13 66 15 77 3 85 14 94 12 101 17 111 10 119 12 127 6" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></svg></button><button class="stat stat-ram" type="button" data-pose="ram" aria-label="Посмотреть на модели — Память, 24,8 ГБ"><span class="stat-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v-2"/><path d="M12 18v-2"/><path d="M16 12v-2"/><path d="M16 18v-2"/><path d="M2 11h1.5"/><path d="M20 18v-2"/><path d="M20.5 11H22"/><path d="M4 18v-2"/><path d="M8 12v-2"/><path d="M8 18v-2"/><rect x="2" y="6" width="20" height="10" rx="2"/></svg>Память</span><strong>24,8<span> ГБ</span></strong><span class="ram-meter"></span></button><button class="stat stat-battery" type="button" data-pose="battery" aria-label="Посмотреть на модели — Батарея, 82%"><span class="stat-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 7-3 5h4l-3 5"/><path d="M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935"/><path d="M22 14v-4"/><path d="M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936"/></svg>Батарея</span><strong>82<span>%</span></strong><span class="power-meter"><i></i></span></button></div>
+     <button type="button" class="line-mode" hidden aria-pressed="false" aria-label="Контурный вид" title="Контурный вид"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg></button>
+     <button type="button" class="reset" hidden aria-label="Сбросить ракурс" title="Сбросить ракурс"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg></button>
+    </div>
+    <figcaption>
+     <div class="view-controls" role="group" aria-label="Выбрать компонент" hidden><button type="button" data-pose="home" aria-label="MacBook" title="MacBook" aria-pressed="true"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 5a2 2 0 0 1 2 2v8.526a2 2 0 0 0 .212.897l1.068 2.127a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45l1.068-2.127A2 2 0 0 0 4 15.526V7a2 2 0 0 1 2-2z"/><path d="M20.054 15.987H3.946"/></svg><span>MacBook</span></button><button type="button" data-pose="cpu" aria-label="CPU" title="CPU" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg><span>CPU</span></button><button type="button" data-pose="ram" aria-label="Память" title="Память" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v-2"/><path d="M12 18v-2"/><path d="M16 12v-2"/><path d="M16 18v-2"/><path d="M2 11h1.5"/><path d="M20 18v-2"/><path d="M20.5 11H22"/><path d="M4 18v-2"/><path d="M8 12v-2"/><path d="M8 18v-2"/><rect x="2" y="6" width="20" height="10" rx="2"/></svg><span>Память</span></button><button type="button" data-pose="fans" aria-label="Охлаждение" title="Охлаждение" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618l1.45-5.412Z"/><path d="M12 12v.01"/></svg><span>Охлаждение</span></button><button type="button" data-pose="battery" aria-label="Батарея" title="Батарея" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 7-3 5h4l-3 5"/><path d="M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935"/><path d="M22 14v-4"/><path d="M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936"/></svg><span>Батарея</span></button></div>
+     <span class="drag-note"><span class="drag-help"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.466 7.5C15.643 4.237 13.952 2 12 2 9.239 2 7 6.477 7 12s2.239 10 5 10c.342 0 .677-.069 1-.2"/><path d="m15.194 13.707 3.814 1.86-1.86 3.814"/><path d="M19 15.57c-1.804.885-4.274 1.43-7 1.43-5.523 0-10-2.239-10-5s4.477-5 10-5c4.838 0 8.873 1.718 9.8 4"/></svg> Потяните, чтобы повернуть <span>·</span></span> Демо-данные</span>
+    </figcaption>
+   </figure>
+ </div>
+ </section>
+<section class="directory" id="tools" aria-labelledby="tools-title">
+ <div class="wrap"><div class="tools-heading">
+ <div><p class="kicker">Возможности Mighty</p>
+ <h2 id="tools-title">16 инструментов<span class="dot">.</span></h2></div>
+ <div class="filters" role="group" aria-label="Разделы" hidden><button type="button" data-filter="0" aria-pressed="true">Все</button><button type="button" data-filter="1" aria-pressed="false">Мониторинг</button><button type="button" data-filter="2" aria-pressed="false">Управление</button><button type="button" data-filter="3" aria-pressed="false">Рабочее место</button></div></div>
+ <div class="matrix"><a href="#dashboard" class="tile" data-group="1" style="--accent:#0676fa">
+   <img class="app-icon" src="icon-dashboard.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Обзор</strong><span>Состояние Mac в 3D</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#cpu" class="tile" data-group="1" style="--accent:#0676fa">
+   <img class="app-icon" src="icon-cpu.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Процессор и графика</strong><span>Загрузка по ядрам</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#memory" class="tile" data-group="1" style="--accent:#7050ee">
+   <img class="app-icon" src="icon-memory.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Память</strong><span>Расход и освобождение ОЗУ</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#cooling" class="tile" data-group="1" style="--accent:#009693">
+   <img class="app-icon" src="icon-cooling.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Охлаждение</strong><span>Датчики и вентиляторы</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#network" class="tile" data-group="1" style="--accent:#008cab">
+   <img class="app-icon" src="icon-network.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Сеть</strong><span>Wi-Fi, трафик и NAS</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#bluetooth" class="tile" data-group="1" style="--accent:#4266f8">
+   <img class="app-icon" src="icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Bluetooth</strong><span>Наушники и аксессуары</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#battery" class="tile" data-group="1" style="--accent:#159958">
+   <img class="app-icon" src="icon-battery.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Батарея</strong><span>Здоровье и лимит заряда</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#ai" class="tile" data-group="1" style="--accent:#8145e2">
+   <img class="app-icon" src="icon-ai.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>AI-инструменты</strong><span>Лимиты, токены и модели</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#storage" class="tile" data-group="2" style="--accent:#0876f1">
+   <img class="app-icon" src="icon-storage.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Диски</strong><span>Карта файлов и дубликаты</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#care" class="tile" data-group="2" style="--accent:#009879">
+   <img class="app-icon" src="icon-care.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Уход за Mac</strong><span>Проверки и очистка</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#apps" class="tile" data-group="2" style="--accent:#7050ed">
+   <img class="app-icon" src="icon-apps.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Приложения</strong><span>Удаление и обновления</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#benchmarks" class="tile" data-group="2" style="--accent:#dc6219">
+   <img class="app-icon" src="icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Тесты</strong><span>Сравнение результатов</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#menu" class="tile" data-group="3" style="--accent:#597287">
+   <img class="app-icon" src="icon-menu.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Строка меню</strong><span>Индикаторы и Live Island</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#displays" class="tile" data-group="3" style="--accent:#5451ed">
+   <img class="app-icon" src="icon-displays.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Дисплеи</strong><span>Яркость и расположение</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#windows" class="tile" data-group="3" style="--accent:#0071e7">
+   <img class="app-icon" src="icon-windows.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Окна</strong><span>15 зон для привязки</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a><a href="#clipboard" class="tile" data-group="3" style="--accent:#d9630e">
+   <img class="app-icon" src="icon-clipboard.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Буфер обмена</strong><span>Поиск и избранное</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+ </a></div>
+ <div class="tour-line"><p>Выберите инструмент или посмотрите все по порядку.</p><a class="more blue" href="#dashboard">Начать экскурсию <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+ </div></section>
+<section class="tour" aria-label="Знакомство с Mighty">
+<div class="tour-rail" hidden><nav class="wrap rail" aria-label="Навигация по экскурсии">
+ <a class="rail-exit" href="#tools" aria-label="К списку инструментов"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>Все функции</span></a>
+ <div class="rail-icons"><a href="#dashboard" aria-label="Обзор" title="Обзор" data-step="0"><img class="app-icon" src="icon-dashboard.svg" alt="" width="52" height="52" decoding="async"></a><a href="#cpu" aria-label="Процессор и графика" title="Процессор и графика" data-step="1"><img class="app-icon" src="icon-cpu.svg" alt="" width="52" height="52" decoding="async"></a><a href="#memory" aria-label="Память" title="Память" data-step="2"><img class="app-icon" src="icon-memory.svg" alt="" width="52" height="52" decoding="async"></a><a href="#cooling" aria-label="Охлаждение" title="Охлаждение" data-step="3"><img class="app-icon" src="icon-cooling.svg" alt="" width="52" height="52" decoding="async"></a><a href="#network" aria-label="Сеть" title="Сеть" data-step="4"><img class="app-icon" src="icon-network.svg" alt="" width="52" height="52" decoding="async"></a><a href="#bluetooth" aria-label="Bluetooth" title="Bluetooth" data-step="5"><img class="app-icon" src="icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"></a><a href="#battery" aria-label="Батарея" title="Батарея" data-step="6"><img class="app-icon" src="icon-battery.svg" alt="" width="52" height="52" decoding="async"></a><a href="#ai" aria-label="AI-инструменты" title="AI-инструменты" data-step="7"><img class="app-icon" src="icon-ai.svg" alt="" width="52" height="52" decoding="async"></a><a href="#storage" aria-label="Диски" title="Диски" data-step="8"><img class="app-icon" src="icon-storage.svg" alt="" width="52" height="52" decoding="async"></a><a href="#care" aria-label="Уход за Mac" title="Уход за Mac" data-step="9"><img class="app-icon" src="icon-care.svg" alt="" width="52" height="52" decoding="async"></a><a href="#apps" aria-label="Приложения" title="Приложения" data-step="10"><img class="app-icon" src="icon-apps.svg" alt="" width="52" height="52" decoding="async"></a><a href="#benchmarks" aria-label="Тесты" title="Тесты" data-step="11"><img class="app-icon" src="icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"></a><a href="#menu" aria-label="Строка меню" title="Строка меню" data-step="12"><img class="app-icon" src="icon-menu.svg" alt="" width="52" height="52" decoding="async"></a><a href="#displays" aria-label="Дисплеи" title="Дисплеи" data-step="13"><img class="app-icon" src="icon-displays.svg" alt="" width="52" height="52" decoding="async"></a><a href="#windows" aria-label="Окна" title="Окна" data-step="14"><img class="app-icon" src="icon-windows.svg" alt="" width="52" height="52" decoding="async"></a><a href="#clipboard" aria-label="Буфер обмена" title="Буфер обмена" data-step="15"><img class="app-icon" src="icon-clipboard.svg" alt="" width="52" height="52" decoding="async"></a></div>
+ <div class="rail-next"><span class="rail-counter"><strong>01</strong> / 16</span><a class="arrow rail-prev" aria-label="Назад" href="#tools"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a><a class="arrow rail-forward" aria-label="Дальше" href="#cpu"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></div>
+ </nav></div>
+<article class="chapter" id="dashboard" aria-labelledby="heading-dashboard" data-index="0" style="--accent:#0676fa">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-dashboard.svg" alt="" width="52" height="52" decoding="async"><span>01 <b>/</b> Dashboard</span></div>
+     <h2 id="heading-dashboard">Что происходит с Mac прямо сейчас?</h2>
+     <p>Откройте Dashboard, когда Mac начнёт греться или шуметь. Рядом с моделью видно, что изменилось — нагрузка, память или температура.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Нажмите на показатель, чтобы перейти к графикам и процессам.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Закрепите нужные карточки и скройте те, к которым редко обращаетесь.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сверьте модель, чип, объём памяти и версию macOS в панели This Mac.</span></li></ul>
+     <a class="continue" href="#cpu">Процессор и графика <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="dashboard.webp" class="preview" aria-label="Увеличить Обзор">
+       <img src="dashboard.webp" loading="lazy" alt="Окно Mighty · Dashboard · Обзор" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Обзор">
+      <a href="dashboard.webp" aria-current="true" data-alt="Окно Mighty · Dashboard · Обзор" data-size="2040 1442">Обзор</a><a href="dashboard-2.webp" aria-current="false" data-alt="Окно Mighty · Dashboard · Контурный вид" data-size="2040 1442">Контурный вид</a>
+     </div><a class="expand" href="dashboard.webp" aria-label="Во весь экран · Обзор"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="cpu" aria-labelledby="heading-cpu" data-index="1" style="--accent:#0676fa">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-cpu.svg" alt="" width="52" height="52" decoding="async"><span>02 <b>/</b> CPU &amp; GPU</span></div>
+     <h2 id="heading-cpu">Что заняло процессор?</h2>
+     <p>Экспорт видео идёт медленнее обычного. Посмотрите, какие ядра заняты и как меняется нагрузка на графику.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сопоставьте графики CPU и GPU за один и тот же отрезок времени.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Откройте список самых активных процессов и изучите нужный.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Проверьте частоты, нагрев и потребление энергии, если Mac передаёт эти показания.</span></li></ul>
+     <a class="continue" href="#memory">Память <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="cpu.webp" class="preview" aria-label="Увеличить Процессор и графика">
+       <img src="cpu.webp" loading="lazy" alt="Окно Mighty · CPU &amp; GPU · Нагрузка" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Процессор и графика">
+      <a href="cpu.webp" aria-current="true" data-alt="Окно Mighty · CPU &amp; GPU · Нагрузка" data-size="2040 1442">Нагрузка</a><a href="cpu-2.webp" aria-current="false" data-alt="Окно Mighty · CPU &amp; GPU · Температура" data-size="2040 1442">Температура</a>
+     </div><a class="expand" href="cpu.webp" aria-label="Во весь экран · Процессор и графика"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="memory" aria-labelledby="heading-memory" data-index="2" style="--accent:#7050ee">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-memory.svg" alt="" width="52" height="52" decoding="async"><span>03 <b>/</b> Memory</span></div>
+     <h2 id="heading-memory">Куда ушла память?</h2>
+     <p>Большой кэш бывает полезен. Индикатор нагрузки на память поможет понять, хватает ли программам места.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Разберите расход по приложениям, сжатой памяти, кэшу и файлу подкачки.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Нажмите Free up RAM в строке меню. По умолчанию Mighty очистит свои кэши и покажет замер до и после.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Для выхода из программ и выгрузки локальных моделей выберите их и подтвердите действие. Объём освобождённой памяти зависит от нагрузки.</span></li></ul>
+     <a class="continue" href="#cooling">Охлаждение <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="memory.webp" class="preview" aria-label="Увеличить Память">
+       <img src="memory.webp" loading="lazy" alt="Окно Mighty · Memory · Модуль" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Память">
+      <a href="memory.webp" aria-current="true" data-alt="Окно Mighty · Memory · Модуль" data-size="2040 1442">Модуль</a><a href="memory-2.webp" aria-current="false" data-alt="Окно Mighty · Memory · Диаграмма" data-size="2040 1442">Диаграмма</a>
+     </div><a class="expand" href="memory.webp" aria-label="Во весь экран · Память"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="cooling" aria-labelledby="heading-cooling" data-index="3" style="--accent:#009693">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-cooling.svg" alt="" width="52" height="52" decoding="async"><span>04 <b>/</b> Cooling</span></div>
+     <h2 id="heading-cooling">Откуда этот шум?</h2>
+     <p>Посмотрите, как менялись обороты вентиляторов и температура чипа, пока Mac выполнял тяжёлую задачу.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сравните показания датчиков и скорость каждого доступного вентилятора.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Оставьте управление macOS или задайте постоянные обороты либо кривую по температуре.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ручные режимы требуют совместимого Mac с вентиляторами и отдельной службы, которую разрешает владелец.</span></li></ul>
+     <a class="continue" href="#network">Сеть <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="cooling.webp" class="preview" aria-label="Увеличить Охлаждение">
+       <img src="cooling.webp" loading="lazy" alt="Окно Mighty · Cooling · Автоматически" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Охлаждение">
+      <a href="cooling.webp" aria-current="true" data-alt="Окно Mighty · Cooling · Автоматически" data-size="2040 1442">Автоматически</a><a href="cooling-2.webp" aria-current="false" data-alt="Окно Mighty · Cooling · Кривая" data-size="2040 1442">Кривая</a>
+     </div><a class="expand" href="cooling.webp" aria-label="Во весь экран · Охлаждение"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="network" aria-labelledby="heading-network" data-index="4" style="--accent:#008cab">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-network.svg" alt="" width="52" height="52" decoding="async"><span>05 <b>/</b> Network</span></div>
+     <h2 id="heading-network">Кто занял канал?</h2>
+     <p>Видеозвонок прерывается. Сначала проверьте сигнал Wi-Fi, затем откройте Inspector и посмотрите, какие приложения передают данные.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сравните приём, отдачу и задержку. Откройте историю трафика по дням.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Посмотрите активные соединения и объём данных по приложениям. В этой бете правила App Firewall сохраняются как черновики без блокировки.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Найдите сетевой диск в Drives, подключите его через Finder и изучите размеры папок.</span></li></ul>
+     <a class="continue" href="#bluetooth">Bluetooth <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="network.webp" class="preview" aria-label="Увеличить Сеть">
+       <img src="network.webp" loading="lazy" alt="Окно Mighty · Network · Wi-Fi" width="2040" height="1479" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Сеть">
+      <a href="network.webp" aria-current="true" data-alt="Окно Mighty · Network · Wi-Fi" data-size="2040 1479">Wi-Fi</a><a href="network-2.webp" aria-current="false" data-alt="Окно Mighty · Network · Трафик" data-size="2040 1442">Трафик</a>
+     </div><a class="expand" href="network.webp" aria-label="Во весь экран · Сеть"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="bluetooth" aria-labelledby="heading-bluetooth" data-index="5" style="--accent:#4266f8">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"><span>06 <b>/</b> Bluetooth</span></div>
+     <h2 id="heading-bluetooth">Хватит ли заряда на встречу?</h2>
+     <p>Проверьте наушники перед звонком. Mighty разделяет подключённые устройства и те, с которыми Mac уже знаком.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Посмотрите заряд аксессуаров, которые передают его в macOS.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Подключите устройство или временно отключите наушники, сохранив пару.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Найдите устройства поблизости и перейдите в настройки Bluetooth для сопряжения.</span></li></ul>
+     <a class="continue" href="#battery">Батарея <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="bluetooth.webp" class="preview" aria-label="Увеличить Bluetooth">
+       <img src="bluetooth.webp" loading="lazy" alt="Окно Mighty · Bluetooth · Устройства" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Bluetooth">
+      <a href="bluetooth.webp" aria-current="true" data-alt="Окно Mighty · Bluetooth · Устройства" data-size="2040 1442">Устройства</a><a href="bluetooth-2.webp" aria-current="false" data-alt="Окно Mighty · Bluetooth · Тёмная тема" data-size="2040 1442">Тёмная тема</a>
+     </div><a class="expand" href="bluetooth.webp" aria-label="Во весь экран · Bluetooth"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="battery" aria-labelledby="heading-battery" data-index="6" style="--accent:#159958">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-battery.svg" alt="" width="52" height="52" decoding="async"><span>07 <b>/</b> Battery</span></div>
+     <h2 id="heading-battery">Как проходит день без розетки?</h2>
+     <p>Сопоставьте график заряда с моментами подключения питания. Сразу видно, когда батарея разряжалась быстрее всего.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сверьте число циклов, температуру и текущую ёмкость с заводской.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Посмотрите, сколько энергии поступает от адаптера и сколько потребляет Mac, когда эти данные доступны.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Задайте лимит заряда на поддерживаемом Mac. Для этого нужна отдельная служба с разрешением владельца.</span></li></ul>
+     <a class="continue" href="#ai">AI-инструменты <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="battery.webp" class="preview" aria-label="Увеличить Батарея">
+       <img src="battery.webp" loading="lazy" alt="Окно Mighty · Battery · Питание" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Батарея">
+      <a href="battery.webp" aria-current="true" data-alt="Окно Mighty · Battery · Питание" data-size="2040 1442">Питание</a><a href="battery-2.webp" aria-current="false" data-alt="Окно Mighty · Battery · История заряда" data-size="2040 1442">История заряда</a>
+     </div><a class="expand" href="battery.webp" aria-label="Во весь экран · Батарея"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="ai" aria-labelledby="heading-ai" data-index="7" style="--accent:#8145e2">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-ai.svg" alt="" width="52" height="52" decoding="async"><span>08 <b>/</b> AI Tools</span></div>
+     <h2 id="heading-ai">Хватит ли лимита до конца недели?</h2>
+     <p>Сравните оставшийся лимит с тем, сколько времени прошло. Mighty предупредит, когда вы начнёте расходовать его быстрее плана.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Следите за доступными лимитами Codex и Claude, оценкой скорости генерации и статистикой токенов по дням и проектам.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Посмотрите загруженные модели LM Studio и выгрузите ненужную после подтверждения.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Подключите совместимый чат по желанию. Например, спросите у него, сколько памяти свободно на Mac.</span></li></ul>
+     <a class="continue" href="#storage">Диски <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="ai.webp" class="preview" aria-label="Увеличить AI-инструменты">
+       <img src="ai.webp" loading="lazy" alt="Окно Mighty · AI Tools · Облако" width="2040" height="1479" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · AI-инструменты">
+      <a href="ai.webp" aria-current="true" data-alt="Окно Mighty · AI Tools · Облако" data-size="2040 1479">Облако</a><a href="ai-2.webp" aria-current="false" data-alt="Окно Mighty · AI Tools · Модели" data-size="2040 1442">Модели</a><a href="ai-3.webp" aria-current="false" data-alt="Окно Mighty · AI Tools · Чат" data-size="2040 1442">Чат</a>
+     </div><a class="expand" href="ai.webp" aria-label="Во весь экран · AI-инструменты"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="storage" aria-labelledby="heading-storage" data-index="8" style="--accent:#0876f1">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-storage.svg" alt="" width="52" height="52" decoding="async"><span>09 <b>/</b> Storage</span></div>
+     <h2 id="heading-storage">Что съело всё место?</h2>
+     <p>Откройте карту диска или одной папки. Чем больше сектор, тем больше места занимают файлы. Щелчок покажет, что внутри.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Переключайтесь между кольцами, плитками и списком. Смотрите, где лежат самые большие файлы.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сравните дубликаты по содержимому и проверьте выбор перед удалением.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Подключите внешний накопитель или сетевую папку. Для поддерживаемых дисков доступна проверка состояния.</span></li></ul>
+     <a class="continue" href="#care">Уход за Mac <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="storage.webp" class="preview" aria-label="Увеличить Диски">
+       <img src="storage.webp" loading="lazy" alt="Окно Mighty · Storage · Карта файлов" width="2040" height="1479" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Диски">
+      <a href="storage.webp" aria-current="true" data-alt="Окно Mighty · Storage · Карта файлов" data-size="2040 1479">Карта файлов</a><a href="storage-2.webp" aria-current="false" data-alt="Окно Mighty · Storage · Диски" data-size="2040 1442">Диски</a>
+     </div><a class="expand" href="storage.webp" aria-label="Во весь экран · Диски"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="care" aria-labelledby="heading-care" data-index="9" style="--accent:#009879">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-care.svg" alt="" width="52" height="52" decoding="async"><span>10 <b>/</b> Mac Care</span></div>
+     <h2 id="heading-care">С чего начать уборку?</h2>
+     <p>Запустите быструю проверку перед большой загрузкой. Mighty покажет, сколько места осталось и какие папки доступны для анализа.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Проверьте состояние индекса Spotlight, автозапуск и фоновые элементы.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Найдите устаревшие кэши приложений и локальные кэши Mail и Thunderbird.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Просмотрите файлы и выберите, что переместить в корзину. Само сканирование ничего не удаляет.</span></li></ul>
+     <a class="continue" href="#apps">Приложения <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="care.webp" class="preview" aria-label="Увеличить Уход за Mac">
+       <img src="care.webp" loading="lazy" alt="Окно Mighty · Mac Care · Проверки" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Уход за Mac">
+      <a href="care.webp" aria-current="true" data-alt="Окно Mighty · Mac Care · Проверки" data-size="2040 1442">Проверки</a><a href="care-2.webp" aria-current="false" data-alt="Окно Mighty · Mac Care · Тёмная тема" data-size="2040 1442">Тёмная тема</a>
+     </div><a class="expand" href="care.webp" aria-label="Во весь экран · Уход за Mac"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="apps" aria-labelledby="heading-apps" data-index="10" style="--accent:#7050ed">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-apps.svg" alt="" width="52" height="52" decoding="async"><span>11 <b>/</b> Applications</span></div>
+     <h2 id="heading-apps">Что останется после программы?</h2>
+     <p>Посмотрите отдельно размер приложения и его данных. Так проще решить, стоит ли сохранять настройки для следующей установки.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ищите программы по названию и сортируйте их по размеру.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Проверьте остаточные файлы, расширения и доступные обновления.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Перед удалением сверьте список файлов. Личные данные по умолчанию остаются на месте.</span></li></ul>
+     <a class="continue" href="#benchmarks">Тесты <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="apps.webp" class="preview" aria-label="Увеличить Приложения">
+       <img src="apps.webp" loading="lazy" alt="Окно Mighty · Applications · Программы" width="2040" height="1479" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Приложения">
+      <a href="apps.webp" aria-current="true" data-alt="Окно Mighty · Applications · Программы" data-size="2040 1479">Программы</a><a href="apps-2.webp" aria-current="false" data-alt="Окно Mighty · Applications · Тёмная тема" data-size="2040 1479">Тёмная тема</a>
+     </div><a class="expand" href="apps.webp" aria-label="Во весь экран · Приложения"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="benchmarks" aria-labelledby="heading-benchmarks" data-index="11" style="--accent:#dc6219">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"><span>12 <b>/</b> Benchmarks</span></div>
+     <h2 id="heading-benchmarks">Изменилась ли скорость?</h2>
+     <p>Запустите один и тот же тест до и после изменения настроек. Для честного сравнения закройте лишние задачи и оставьте тот же режим питания.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Проверьте процессор, графику, память, накопитель или интернет-соединение.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Посмотрите доступные датчики и откройте результаты прошлых запусков.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сопоставьте два замера и сохраните отчёт в PDF.</span></li></ul>
+     <a class="continue" href="#menu">Строка меню <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="benchmarks.webp" class="preview" aria-label="Увеличить Тесты">
+       <img src="benchmarks.webp" loading="lazy" alt="Окно Mighty · Benchmarks · Процессор" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Тесты">
+      <a href="benchmarks.webp" aria-current="true" data-alt="Окно Mighty · Benchmarks · Процессор" data-size="2040 1442">Процессор</a><a href="benchmarks-2.webp" aria-current="false" data-alt="Окно Mighty · Benchmarks · Датчики" data-size="2040 1442">Датчики</a>
+     </div><a class="expand" href="benchmarks.webp" aria-label="Во весь экран · Тесты"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="menu" aria-labelledby="heading-menu" data-index="12" style="--accent:#597287">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-menu.svg" alt="" width="52" height="52" decoding="async"><span>13 <b>/</b> Menu Bar</span></div>
+     <h2 id="heading-menu">Держите нужное на виду.</h2>
+     <p>Оставьте в строке меню только те показатели, которые проверяете каждый день. Нажмите на любой из них для подробностей.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Переставляйте индикаторы, выбирайте формат и настраивайте прозрачность панелей.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Включите Live Island для событий питания, подключений и активности AI.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>На macOS 14.2 и новее индикатор воспроизведения учитывает активность поддерживаемых плееров и браузеров. Звук не записывается.</span></li></ul>
+     <a class="continue" href="#displays">Дисплеи <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="menu.webp" class="preview" aria-label="Увеличить Строка меню">
+       <img src="menu.webp" loading="lazy" alt="Окно Mighty · Menu Bar · Live Island" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Строка меню">
+      <a href="menu.webp" aria-current="true" data-alt="Окно Mighty · Menu Bar · Live Island" data-size="2040 1442">Live Island</a><a href="menu-2.webp" aria-current="false" data-alt="Окно Mighty · Menu Bar · Значки" data-size="2040 1442">Значки</a><a href="menu-3.webp" aria-current="false" data-alt="Окно Mighty · Menu Bar · Оформление" data-size="2040 1442">Оформление</a>
+     </div><a class="expand" href="menu.webp" aria-label="Во весь экран · Строка меню"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="displays" aria-labelledby="heading-displays" data-index="13" style="--accent:#5451ed">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-displays.svg" alt="" width="52" height="52" decoding="async"><span>14 <b>/</b> Displays</span></div>
+     <h2 id="heading-displays">Два экрана, один рабочий стол.</h2>
+     <p>Поставили второй монитор слева от MacBook? Расположите его там же на схеме, чтобы курсор переходил через нужный край.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Выберите разрешение, плотность и частоту из доступных в macOS режимов.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сохраните уровни яркости или задайте расписание для совместимых дисплеев.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Запустите звёздную заставку Star Flight или цветные волны Afterglow. Для предпросмотра рабочих столов нужен доступ к записи экрана.</span></li></ul>
+     <a class="continue" href="#windows">Окна <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="displays.webp" class="preview" aria-label="Увеличить Дисплеи">
+       <img src="displays.webp" loading="lazy" alt="Окно Mighty · Displays · Расположение" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Дисплеи">
+      <a href="displays.webp" aria-current="true" data-alt="Окно Mighty · Displays · Расположение" data-size="2040 1442">Расположение</a><a href="displays-2.webp" aria-current="false" data-alt="Окно Mighty · Displays · Заставки" data-size="2040 1479">Заставки</a>
+     </div><a class="expand" href="displays.webp" aria-label="Во весь экран · Дисплеи"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="windows" aria-labelledby="heading-windows" data-index="14" style="--accent:#0071e7">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-windows.svg" alt="" width="52" height="52" decoding="async"><span>15 <b>/</b> Windows</span></div>
+     <h2 id="heading-windows">Слева текст, справа источники.</h2>
+     <p>Подведите окно к краю экрана. Подсветка заранее покажет, какую часть рабочего стола оно займёт, когда вы отпустите мышь.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Выбирайте половины, четверти, трети, заполнение экрана или центрирование.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Примерьте раскладку на модели MacBook. Настройте отступы и сочетания клавиш.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Сохраните расположение окон для повторного использования. Чтобы перемещать окна других программ, разрешите Mighty управлять ими в разделе «Универсальный доступ».</span></li></ul>
+     <a class="continue" href="#clipboard">Буфер обмена <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="windows.webp" class="preview" aria-label="Увеличить Окна">
+       <img src="windows.webp" loading="lazy" alt="Окно Mighty · Windows · Привязка" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Окна">
+      <a href="windows.webp" aria-current="true" data-alt="Окно Mighty · Windows · Привязка" data-size="2040 1442">Привязка</a><a href="windows-2.webp" aria-current="false" data-alt="Окно Mighty · Windows · Клавиши" data-size="2040 1442">Клавиши</a>
+     </div><a class="expand" href="windows.webp" aria-label="Во весь экран · Окна"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+<article class="chapter" id="clipboard" aria-labelledby="heading-clipboard" data-index="15" style="--accent:#d9630e">
+   <div class="wrap spread">
+    <div class="story">
+     <div class="byline"><img class="app-icon" src="icon-clipboard.svg" alt="" width="52" height="52" decoding="async"><span>16 <b>/</b> Clipboard</span></div>
+     <h2 id="heading-clipboard">Что вы копировали до этого?</h2>
+     <p>Включите историю и возвращайтесь к тексту, изображениям и ссылкам на файлы. По умолчанию Mighty ничего не собирает из буфера.</p>
+     <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Ищите по тексту, фильтруйте по типу и закрепляйте нужные фрагменты.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Копируйте текст без форматирования и добавляйте исключения для отдельных программ.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Обычная история хранится в памяти. По желанию избранное можно сохранять на этом Mac в зашифрованном виде.</span></li></ul>
+     <a class="continue" href="#install">Установка Mighty <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
+    </div>
+    <figure class="gallery">
+     <div class="aura"></div>
+     <a href="clipboard.webp" class="preview" aria-label="Увеличить Буфер обмена">
+       <img src="clipboard.webp" loading="lazy" alt="Окно Mighty · Clipboard · История" width="2040" height="1442" decoding="async">
+       <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
+     </a>
+     <figcaption><div role="group" class="choices" aria-label="Снимки экрана · Буфер обмена">
+      <a href="clipboard.webp" aria-current="true" data-alt="Окно Mighty · Clipboard · История" data-size="2040 1442">История</a><a href="clipboard-2.webp" aria-current="false" data-alt="Окно Mighty · Clipboard · Настройки" data-size="2040 1442">Настройки</a>
+     </div><a class="expand" href="clipboard.webp" aria-label="Во весь экран · Буфер обмена"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Увеличить</span></a></figcaption>
+    </figure>
+   </div>
+  </article>
+</section>
+<section id="install" class="download" aria-labelledby="install-title">
+  <div class="wrap delivery">
+   <div class="delivery-copy">
+     <p class="kicker">Mighty 0.9.2 <span>·</span> Бета <span>·</span> Сборка 21</p>
+     <h2 id="install-title">Скачать Mighty<span class="dot">.</span></h2>
+     <p class="intro-note">Один образ для Apple silicon и Intel. Все инструменты Mighty бесплатны.</p>
+     <div class="versions">
+       <p><span>Mighty</span>macOS 14+</p>
+       <p><span>Mighty Classic</span>macOS 10.13–13 · Базовый мониторинг</p>
+     </div>
+     <aside class="note"><div><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><strong>Перед загрузкой</strong></div>
+ <p>У этой бета-версии нет подписи Developer ID и нотариализации Apple. macOS может заблокировать запуск. При предупреждении о повреждении или вредоносном ПО остановитесь. <a href="https://support.apple.com/ru-ru/102445">Памятка Apple <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p></aside>
+     <div class="dl-actions"><a href="https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-0.9.2-macOS-universal.dmg" class="button primary download-dmg"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V3"/><path d="m6 11 6 6 6-6"/><path d="M19 21H5"/></svg> Скачать DMG <span>24,7 МБ</span></a>
+     <a class="more" href="https://github.com/yemelinart/Mighty/releases/tag/v0.9.2"><svg class="icon " viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.37-.93-.9-1.17-.9-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.23 1.87.87 2.33.66.07-.51.28-.86.51-1.06-1.78-.2-3.65-.89-3.65-3.96 0-.88.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.13 0 0 .67-.22 2.2.82A7.64 7.64 0 0 1 8 3.85c.68 0 1.37.09 2.01.27 1.53-1.04 2.2-.82 2.2-.82.43 1.11.16 1.93.08 2.13.51.56.82 1.27.82 2.15 0 3.08-1.88 3.76-3.67 3.96.29.25.55.74.55 1.49v2.18c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg> GitHub <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+   </div>
+   <div class="setup">
+    <img src="setup-ru.webp" alt="Мастер настройки с выбором разрешений Mighty" width="1236" height="1096" loading="lazy">
+   </div>
+  </div>
+ </section>
+ <section class="instructions"><div class="wrap">
+  <div class="guide-heading"><h2>Первый запуск</h2><a class="more blue" href="https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-Install-RU-EN.pdf"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg>Инструкция RU / EN · PDF <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
+  <ol class="steps">
+   <li><span>1</span><h3>Откройте образ</h3><p>Дважды нажмите на DMG. Выберите приложение по версии macOS. Перед обновлением прочитайте инструкцию ниже.</p></li>
+   <li><span>2</span><h3>Перенесите в «Программы»</h3><p>Перетащите выбранное приложение в Applications. Дождитесь копирования, извлеките образ и откройте установленную копию.</p></li>
+   <li><span>3</span><h3>Выберите доступ</h3><p>В мастере Mighty отметьте нужные функции или пропустите настройку. Для Classic этот шаг не нужен.</p></li>
+  </ol>
+  <div class="questions" id="faq"><h2>Вопросы и ответы</h2>
+    <div><details id="answer-1"><summary>Какую версию выбрать?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>На macOS 14 Sonoma и новее установите Mighty из главного окна образа. На macOS 10.13–13 откройте папку macOS 10.13–13 и выберите Mighty Classic. В Classic есть базовые графики процессора, памяти, сети, диска и батареи, а также индикаторы CPU и RAM. Оба приложения подходят для Intel и Apple silicon. Для Apple silicon требуется macOS 11 или новее.</p></details><details id="answer-2"><summary>Как обновить предыдущую сборку?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>Дождитесь окончания операций. Если вы включали ограничение заряда, выберите Battery → Charging &amp; power → Return to system charging. Дождитесь подтверждения, затем выберите Remove battery service. Для ручного охлаждения выберите Cooling → System, проверьте состояние и удалите службу через Remove fan service. Завершите Mighty сочетанием ⌘Q и только затем замените приложение. Если меняется путь, переподключите клиентов в Chat control.</p></details><details id="answer-3"><summary>Обязательно выдавать все разрешения?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>Нет. Начните с базового мониторинга и вернитесь в Settings → Quick Setup в любой момент. Для привязки чужих окон нужен «Универсальный доступ», для названий сетей Wi-Fi — геолокация, для миниатюр рабочих столов — запись экрана. Чтобы изучить одну папку, просто выберите её в Storage.</p></details><details id="answer-4"><summary>Что остаётся на Mac?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>Mighty обрабатывает системные показатели и карты файлов на Mac. История буфера включается отдельно. Проверка скорости, запросы к подключённым AI-сервисам и сетевым дискам используют сеть. На сайте показания демонстрационные, а 3D-модель иллюстрирует устройство MacBook Pro. Расположение компонентов в конкретном Mac может отличаться.</p></details><details id="answer-5"><summary>Что входит в бесплатную версию?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>Все 16 разделов входят в Mighty без подписки. Некоторые действия зависят от модели Mac, версии macOS и разрешений. Доступ к внешним AI-сервисам регулируют их собственные тарифы. Основной интерфейс Mighty на английском. Мастер настройки и Mighty Classic доступны на русском и английском.</p></details><details id="answer-6"><summary>Как проверить скачанный образ?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>В Терминале введите <code>shasum -a 256 </code>, добавьте пробел, перетащите скачанный DMG в окно и нажмите Return. Сравните результат со значением ниже. Если они различаются, не открывайте образ. Совпадение подтверждает целостность файла и само по себе не гарантирует его безопасность.<span class="checksum"><code>9da550cc4570ac49b91e359d2d8f03c7fc67f567498ee61ad7f00a96f0d42a8b</code><button hidden type="button" data-copy="9da550cc4570ac49b91e359d2d8f03c7fc67f567498ee61ad7f00a96f0d42a8b" aria-label="Скопировать SHA-256"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></button></span><a href="https://github.com/yemelinart/Mighty/releases/download/v0.9.2/SHA256SUMS.txt">SHA256SUMS.txt <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p></details><details id="answer-7"><summary>Что нового в 0.9.2?<svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M12 5v14"/></svg></summary><p>В сборке 21 появилась пошаговая настройка доступа на двух языках. Обе версии теперь в одном образе, включая Mighty Classic для старых систем. В 0.9.1 появился плавный переход между компонентами и контурный режим 3D-модели. В 0.9.0 добавилась кнопка Free up RAM с замером результата. <a href="https://github.com/yemelinart/Mighty/releases/tag/v0.9.2">Страница выпуска <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></p></details></div>
+  </div>
+ </div></section>
+</main>
+<footer><div class="wrap footer">
+ <div class="credit"><a class="brand" href="#home"><span class="logo-art"><img src="mighty.png" width="50" height="50" alt=""></span>Mighty</a><span>© 2026 Сергей Емелин</span></div>
+ <nav aria-label="Ссылки"><a href="#faq">Вопросы</a><a href="https://github.com/yemelinart/Mighty">GitHub <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a><a href="https://buymeacoffee.com/yemelin">Поддержать автора <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9.5a5.5 5.5 0 0 1 9.591-3.676.56.56 0 0 0 .818 0A5.49 5.49 0 0 1 22 9.5c0 2.29-1.5 4-3 5.5l-5.492 5.313a2 2 0 0 1-3 .019L5 15c-1.5-1.5-3-3.2-3-5.5"/></svg></a>
+ <a href="#home" class="arrow" aria-label="В начало страницы"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg></a></nav>
+</div></footer>
+<dialog id="viewer" aria-labelledby="viewer-title">
+ <div class="viewer-nav"><div class="viewer-head"><strong id="viewer-title"></strong><span id="viewer-sub" aria-live="polite"></span></div>
+ <div class="viewer-actions"><button type="button" class="magnify" aria-label="Масштаб" aria-pressed="false"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="8" x2="14" y1="11" y2="11"/></svg></button>
+ <button type="button" class="back" aria-label="Назад"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button><button type="button" class="forward" aria-label="Дальше"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button><button type="button" class="close" aria-label="Закрыть" autofocus><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg></button></div></div>
+ <div class="viewer-img"><img alt=""></div>
+</dialog>
+</body></html>

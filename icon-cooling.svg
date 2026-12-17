@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="92" viewBox="0 0 23 23">
+<!-- Lucide Fan. License in Lucide-LICENSE.txt -->
+<defs><linearGradient id="fansBg" x1="0.235" y1="0" x2="0.765" y2="1"><stop stop-color="#00abab"/><stop offset="1" stop-color="#00abab"/></linearGradient><linearGradient id="fansShade" x1="0.235" y1="0" x2="0.765" y2="1"><stop stop-color="white" stop-opacity=".28"/><stop offset=".6" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="black" stop-opacity=".07"/></linearGradient></defs>
+<rect width="23" height="23" rx="6.55" fill="url(#fansBg)"/><rect width="23" height="23" rx="6.55" fill="url(#fansShade)"/>
+<svg aria-hidden="true" x="4" y="4" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M10.827 16.379a6.082 6.082 0 0 1-8.618-7.002l5.412 1.45a6.082 6.082 0 0 1 7.002-8.618l-1.45 5.412a6.082 6.082 0 0 1 8.618 7.002l-5.412-1.45a6.082 6.082 0 0 1-7.002 8.618l1.45-5.412Z"/><path d="M12 12v.01"/></svg></svg>
