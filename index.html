@@ -25,11 +25,11 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mighty","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"0.9.2 beta","url":"https://yemelinart.github.io/Mighty/","image":"https://yemelinart.github.io/Mighty/social.png","screenshot":"https://yemelinart.github.io/Mighty/dashboard.webp","description":"Monitor your hardware, find large files, manage charging and arrange windows. 16 free tools for Macs with Apple silicon and Intel.","author":{"@type":"Person","name":"Sergey Yemelin"},"downloadUrl":"https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-0.9.2-macOS-universal.dmg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Dashboard","CPU & GPU","Memory","Cooling","Network","Bluetooth","Battery","AI tools","Storage","Mac Care","Applications","Benchmarks","Menu bar","Displays","Windows","Clipboard"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Mighty","operatingSystem":"macOS 14+","applicationCategory":"UtilitiesApplication","softwareVersion":"0.9.2 beta","url":"https://yemelinart.github.io/Mighty/","image":"https://yemelinart.github.io/Mighty/social.png","screenshot":"https://yemelinart.github.io/Mighty/assets/dashboard.webp","description":"Monitor your hardware, find large files, manage charging and arrange windows. 16 free tools for Macs with Apple silicon and Intel.","author":{"@type":"Person","name":"Sergey Yemelin"},"downloadUrl":"https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-0.9.2-macOS-universal.dmg","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Dashboard","CPU & GPU","Memory","Cooling","Network","Bluetooth","Battery","AI tools","Storage","Mac Care","Applications","Benchmarks","Menu bar","Displays","Windows","Clipboard"]}</script>
 <script>try{if(!location.pathname.endsWith('index.html') && (localStorage.getItem('mighty-locale')||navigator.language).toLowerCase().startsWith('ru'))location.replace('ru.html'+location.search+location.hash)}catch{}</script>
 <link rel="stylesheet" href="site.css">
-<script defer src="notebook.js"></script>
-<script defer src="site.js"></script>
+<script defer src="notebook.js?v=2"></script>
+<script defer src="site.js?v=2"></script>
 </head>
 <body>
 <a class="skip" href="#tools">Skip to tools</a>
@@ -59,7 +59,7 @@
    </div>
    <figure class="stage" aria-label="Interactive model with sample readings" data-view="home">
     <div class="scene">
-     <img id="poster" alt="Mighty’s MacBook illustration" src="model-home.webp" width="1800" height="1360" fetchpriority="high">
+     <img id="poster" alt="Mighty’s MacBook illustration" src="assets/model-home.webp" width="1800" height="1360" fetchpriority="high">
      <div id="stage-slot"></div>
      <div class="stats" hidden><button class="stat stat-cpu" type="button" data-pose="cpu" aria-label="Show on model — CPU, 28%"><span class="stat-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20v2"/><path d="M12 2v2"/><path d="M17 20v2"/><path d="M17 2v2"/><path d="M2 12h2"/><path d="M2 17h2"/><path d="M2 7h2"/><path d="M20 12h2"/><path d="M20 17h2"/><path d="M20 7h2"/><path d="M7 20v2"/><path d="M7 2v2"/><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>CPU</span><strong>28<span>%</span></strong><svg class="spark" viewBox="0 0 128 25" fill="none" aria-hidden="true"><defs><linearGradient id="glow" x1="0%" x2="0%" y1="0%" y2="100%"><stop stop-color="currentColor" stop-opacity=".25"/><stop offset="1" stop-color="currentColor" stop-opacity=".015"/></linearGradient></defs><path d="M1 18 11 15 19 18 27 13 35 14 42 6 50 19 57 13 66 15 77 3 85 14 94 12 101 17 111 10 119 12 127 6V25H1" fill="url(#glow)"/><path d="M1 18 11 15 19 18 27 13 35 14 42 6 50 19 57 13 66 15 77 3 85 14 94 12 101 17 111 10 119 12 127 6" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round"/></svg></button><button class="stat stat-ram" type="button" data-pose="ram" aria-label="Show on model — Memory, 24.8 GB"><span class="stat-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 12v-2"/><path d="M12 18v-2"/><path d="M16 12v-2"/><path d="M16 18v-2"/><path d="M2 11h1.5"/><path d="M20 18v-2"/><path d="M20.5 11H22"/><path d="M4 18v-2"/><path d="M8 12v-2"/><path d="M8 18v-2"/><rect x="2" y="6" width="20" height="10" rx="2"/></svg>Memory</span><strong>24.8<span> GB</span></strong><span class="ram-meter"></span></button><button class="stat stat-battery" type="button" data-pose="battery" aria-label="Show on model — Battery, 82%"><span class="stat-title"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 7-3 5h4l-3 5"/><path d="M14.856 6H16a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.935"/><path d="M22 14v-4"/><path d="M5.14 18H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h2.936"/></svg>Battery</span><strong>82<span>%</span></strong><span class="power-meter"><i></i></span></button></div>
      <button type="button" class="line-mode" hidden aria-pressed="false" aria-label="Line art" title="Line art"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15.707 21.293a1 1 0 0 1-1.414 0l-1.586-1.586a1 1 0 0 1 0-1.414l5.586-5.586a1 1 0 0 1 1.414 0l1.586 1.586a1 1 0 0 1 0 1.414z"/><path d="m18 13-1.375-6.874a1 1 0 0 0-.746-.776L3.235 2.028a1 1 0 0 0-1.207 1.207L5.35 15.879a1 1 0 0 0 .776.746L13 18"/><path d="m2.3 2.3 7.286 7.286"/><circle cx="11" cy="11" r="2"/></svg></button>
@@ -78,50 +78,50 @@
  <h2 id="tools-title">16 tools<span class="dot">.</span></h2></div>
  <div class="filters" role="group" aria-label="Categories" hidden><button type="button" data-filter="0" aria-pressed="true">All</button><button type="button" data-filter="1" aria-pressed="false">Monitor</button><button type="button" data-filter="2" aria-pressed="false">Manage</button><button type="button" data-filter="3" aria-pressed="false">Workspace</button></div></div>
  <div class="matrix"><a href="#dashboard" class="tile" data-group="1" style="--accent:#0676fa">
-   <img class="app-icon" src="icon-dashboard.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Dashboard</strong><span>Your Mac in 3D</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-dashboard.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Dashboard</strong><span>Your Mac in 3D</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#cpu" class="tile" data-group="1" style="--accent:#0676fa">
-   <img class="app-icon" src="icon-cpu.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>CPU &amp; GPU</strong><span>Load by core</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-cpu.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>CPU &amp; GPU</strong><span>Load by core</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#memory" class="tile" data-group="1" style="--accent:#7050ee">
-   <img class="app-icon" src="icon-memory.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Memory</strong><span>Pressure and RAM cleanup</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-memory.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Memory</strong><span>Pressure and RAM cleanup</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#cooling" class="tile" data-group="1" style="--accent:#009693">
-   <img class="app-icon" src="icon-cooling.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Cooling</strong><span>Sensors and fan curves</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-cooling.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Cooling</strong><span>Sensors and fan curves</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#network" class="tile" data-group="1" style="--accent:#008cab">
-   <img class="app-icon" src="icon-network.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Network</strong><span>Wi-Fi, traffic and NAS</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-network.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Network</strong><span>Wi-Fi, traffic and NAS</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#bluetooth" class="tile" data-group="1" style="--accent:#4266f8">
-   <img class="app-icon" src="icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Bluetooth</strong><span>Headphones and accessories</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Bluetooth</strong><span>Headphones and accessories</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#battery" class="tile" data-group="1" style="--accent:#159958">
-   <img class="app-icon" src="icon-battery.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Battery</strong><span>Health and charge limits</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-battery.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Battery</strong><span>Health and charge limits</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#ai" class="tile" data-group="1" style="--accent:#8145e2">
-   <img class="app-icon" src="icon-ai.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>AI tools</strong><span>Limits, tokens and models</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-ai.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>AI tools</strong><span>Limits, tokens and models</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#storage" class="tile" data-group="2" style="--accent:#0876f1">
-   <img class="app-icon" src="icon-storage.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Storage</strong><span>Disk maps and duplicates</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-storage.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Storage</strong><span>Disk maps and duplicates</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#care" class="tile" data-group="2" style="--accent:#009879">
-   <img class="app-icon" src="icon-care.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Mac Care</strong><span>Checks and cleanup</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-care.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Mac Care</strong><span>Checks and cleanup</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#apps" class="tile" data-group="2" style="--accent:#7050ed">
-   <img class="app-icon" src="icon-apps.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Applications</strong><span>Uninstall and updates</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-apps.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Applications</strong><span>Uninstall and updates</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#benchmarks" class="tile" data-group="2" style="--accent:#dc6219">
-   <img class="app-icon" src="icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Benchmarks</strong><span>Compare test results</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Benchmarks</strong><span>Compare test results</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#menu" class="tile" data-group="3" style="--accent:#597287">
-   <img class="app-icon" src="icon-menu.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Menu bar</strong><span>Indicators and Live Island</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-menu.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Menu bar</strong><span>Indicators and Live Island</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#displays" class="tile" data-group="3" style="--accent:#5451ed">
-   <img class="app-icon" src="icon-displays.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Displays</strong><span>Brightness and layout</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-displays.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Displays</strong><span>Brightness and layout</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#windows" class="tile" data-group="3" style="--accent:#0071e7">
-   <img class="app-icon" src="icon-windows.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Windows</strong><span>15 snapping positions</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-windows.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Windows</strong><span>15 snapping positions</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a><a href="#clipboard" class="tile" data-group="3" style="--accent:#d9630e">
-   <img class="app-icon" src="icon-clipboard.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Clipboard</strong><span>Search and favorites</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
+   <img class="app-icon" src="assets/icon-clipboard.svg" alt="" width="52" height="52" decoding="async"><span class="tile-copy"><strong>Clipboard</strong><span>Search and favorites</span></span><svg class="icon open-tile" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
  </a></div>
  <div class="tour-line"><p>Pick a tool or take the full tour in order.</p><a class="more blue" href="#dashboard">Start the tour <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
  </div></section>
 <section class="tour" aria-label="Tour Mighty">
 <div class="tour-rail" hidden><nav class="wrap rail" aria-label="Tour navigation">
  <a class="rail-exit" href="#tools" aria-label="All tools"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg><span>All tools</span></a>
- <div class="rail-icons"><a href="#dashboard" aria-label="Dashboard" title="Dashboard" data-step="0"><img class="app-icon" src="icon-dashboard.svg" alt="" width="52" height="52" decoding="async"></a><a href="#cpu" aria-label="CPU &amp; GPU" title="CPU &amp; GPU" data-step="1"><img class="app-icon" src="icon-cpu.svg" alt="" width="52" height="52" decoding="async"></a><a href="#memory" aria-label="Memory" title="Memory" data-step="2"><img class="app-icon" src="icon-memory.svg" alt="" width="52" height="52" decoding="async"></a><a href="#cooling" aria-label="Cooling" title="Cooling" data-step="3"><img class="app-icon" src="icon-cooling.svg" alt="" width="52" height="52" decoding="async"></a><a href="#network" aria-label="Network" title="Network" data-step="4"><img class="app-icon" src="icon-network.svg" alt="" width="52" height="52" decoding="async"></a><a href="#bluetooth" aria-label="Bluetooth" title="Bluetooth" data-step="5"><img class="app-icon" src="icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"></a><a href="#battery" aria-label="Battery" title="Battery" data-step="6"><img class="app-icon" src="icon-battery.svg" alt="" width="52" height="52" decoding="async"></a><a href="#ai" aria-label="AI tools" title="AI tools" data-step="7"><img class="app-icon" src="icon-ai.svg" alt="" width="52" height="52" decoding="async"></a><a href="#storage" aria-label="Storage" title="Storage" data-step="8"><img class="app-icon" src="icon-storage.svg" alt="" width="52" height="52" decoding="async"></a><a href="#care" aria-label="Mac Care" title="Mac Care" data-step="9"><img class="app-icon" src="icon-care.svg" alt="" width="52" height="52" decoding="async"></a><a href="#apps" aria-label="Applications" title="Applications" data-step="10"><img class="app-icon" src="icon-apps.svg" alt="" width="52" height="52" decoding="async"></a><a href="#benchmarks" aria-label="Benchmarks" title="Benchmarks" data-step="11"><img class="app-icon" src="icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"></a><a href="#menu" aria-label="Menu bar" title="Menu bar" data-step="12"><img class="app-icon" src="icon-menu.svg" alt="" width="52" height="52" decoding="async"></a><a href="#displays" aria-label="Displays" title="Displays" data-step="13"><img class="app-icon" src="icon-displays.svg" alt="" width="52" height="52" decoding="async"></a><a href="#windows" aria-label="Windows" title="Windows" data-step="14"><img class="app-icon" src="icon-windows.svg" alt="" width="52" height="52" decoding="async"></a><a href="#clipboard" aria-label="Clipboard" title="Clipboard" data-step="15"><img class="app-icon" src="icon-clipboard.svg" alt="" width="52" height="52" decoding="async"></a></div>
+ <div class="rail-icons"><a href="#dashboard" aria-label="Dashboard" title="Dashboard" data-step="0"><img class="app-icon" src="assets/icon-dashboard.svg" alt="" width="52" height="52" decoding="async"></a><a href="#cpu" aria-label="CPU &amp; GPU" title="CPU &amp; GPU" data-step="1"><img class="app-icon" src="assets/icon-cpu.svg" alt="" width="52" height="52" decoding="async"></a><a href="#memory" aria-label="Memory" title="Memory" data-step="2"><img class="app-icon" src="assets/icon-memory.svg" alt="" width="52" height="52" decoding="async"></a><a href="#cooling" aria-label="Cooling" title="Cooling" data-step="3"><img class="app-icon" src="assets/icon-cooling.svg" alt="" width="52" height="52" decoding="async"></a><a href="#network" aria-label="Network" title="Network" data-step="4"><img class="app-icon" src="assets/icon-network.svg" alt="" width="52" height="52" decoding="async"></a><a href="#bluetooth" aria-label="Bluetooth" title="Bluetooth" data-step="5"><img class="app-icon" src="assets/icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"></a><a href="#battery" aria-label="Battery" title="Battery" data-step="6"><img class="app-icon" src="assets/icon-battery.svg" alt="" width="52" height="52" decoding="async"></a><a href="#ai" aria-label="AI tools" title="AI tools" data-step="7"><img class="app-icon" src="assets/icon-ai.svg" alt="" width="52" height="52" decoding="async"></a><a href="#storage" aria-label="Storage" title="Storage" data-step="8"><img class="app-icon" src="assets/icon-storage.svg" alt="" width="52" height="52" decoding="async"></a><a href="#care" aria-label="Mac Care" title="Mac Care" data-step="9"><img class="app-icon" src="assets/icon-care.svg" alt="" width="52" height="52" decoding="async"></a><a href="#apps" aria-label="Applications" title="Applications" data-step="10"><img class="app-icon" src="assets/icon-apps.svg" alt="" width="52" height="52" decoding="async"></a><a href="#benchmarks" aria-label="Benchmarks" title="Benchmarks" data-step="11"><img class="app-icon" src="assets/icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"></a><a href="#menu" aria-label="Menu bar" title="Menu bar" data-step="12"><img class="app-icon" src="assets/icon-menu.svg" alt="" width="52" height="52" decoding="async"></a><a href="#displays" aria-label="Displays" title="Displays" data-step="13"><img class="app-icon" src="assets/icon-displays.svg" alt="" width="52" height="52" decoding="async"></a><a href="#windows" aria-label="Windows" title="Windows" data-step="14"><img class="app-icon" src="assets/icon-windows.svg" alt="" width="52" height="52" decoding="async"></a><a href="#clipboard" aria-label="Clipboard" title="Clipboard" data-step="15"><img class="app-icon" src="assets/icon-clipboard.svg" alt="" width="52" height="52" decoding="async"></a></div>
  <div class="rail-next"><span class="rail-counter"><strong>01</strong> / 16</span><a class="arrow rail-prev" aria-label="Previous" href="#tools"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></a><a class="arrow rail-forward" aria-label="Next" href="#cpu"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></a></div>
  </nav></div>
 <article class="chapter" id="dashboard" aria-labelledby="heading-dashboard" data-index="0" style="--accent:#0676fa">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-dashboard.svg" alt="" width="52" height="52" decoding="async"><span>01 <b>/</b> Dashboard</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-dashboard.svg" alt="" width="52" height="52" decoding="async"><span>01 <b>/</b> Dashboard</span></div>
      <h2 id="heading-dashboard">What’s happening on your Mac?</h2>
      <p>When your Mac starts running hot, open the dashboard. CPU load, memory use and temperature sit alongside a model you can turn in your hands.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Select a reading to see its history and the processes behind it.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Pin the cards you use often and hide the rest.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check the model, chip, memory and macOS version in This Mac.</span></li></ul>
@@ -129,20 +129,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="dashboard.webp" class="preview" aria-label="Enlarge Dashboard">
-       <img src="dashboard.webp" loading="lazy" alt="Mighty window · Dashboard · Overview" width="2040" height="1442" decoding="async">
+     <a href="assets/dashboard.webp" class="preview" aria-label="Enlarge Dashboard">
+       <img src="assets/dashboard.webp" loading="lazy" alt="Mighty window · Dashboard · Overview" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Dashboard">
-      <a href="dashboard.webp" aria-current="true" data-alt="Mighty window · Dashboard · Overview" data-size="2040 1442">Overview</a><a href="dashboard-2.webp" aria-current="false" data-alt="Mighty window · Dashboard · Line art" data-size="2040 1442">Line art</a>
-     </div><a class="expand" href="dashboard.webp" aria-label="Full screen · Dashboard"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/dashboard.webp" aria-current="true" data-alt="Mighty window · Dashboard · Overview" data-size="2040 1442">Overview</a><a href="assets/dashboard-2.webp" aria-current="false" data-alt="Mighty window · Dashboard · Line art" data-size="2040 1442">Line art</a>
+     </div><a class="expand" href="assets/dashboard.webp" aria-label="Full screen · Dashboard"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="cpu" aria-labelledby="heading-cpu" data-index="1" style="--accent:#0676fa">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-cpu.svg" alt="" width="52" height="52" decoding="async"><span>02 <b>/</b> CPU &amp; GPU</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-cpu.svg" alt="" width="52" height="52" decoding="async"><span>02 <b>/</b> CPU &amp; GPU</span></div>
      <h2 id="heading-cpu">Find the busiest cores.</h2>
      <p>If a video export is taking longer than usual, see how the work is split between the processor and graphics chip.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Compare CPU and GPU load over the same time window.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Open the busiest processes and inspect a single task.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check clock speeds, temperatures and power draw where the hardware reports them.</span></li></ul>
@@ -150,20 +150,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="cpu.webp" class="preview" aria-label="Enlarge CPU &amp; GPU">
-       <img src="cpu.webp" loading="lazy" alt="Mighty window · CPU &amp; GPU · Activity" width="2040" height="1442" decoding="async">
+     <a href="assets/cpu.webp" class="preview" aria-label="Enlarge CPU &amp; GPU">
+       <img src="assets/cpu.webp" loading="lazy" alt="Mighty window · CPU &amp; GPU · Activity" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · CPU &amp; GPU">
-      <a href="cpu.webp" aria-current="true" data-alt="Mighty window · CPU &amp; GPU · Activity" data-size="2040 1442">Activity</a><a href="cpu-2.webp" aria-current="false" data-alt="Mighty window · CPU &amp; GPU · Temperature" data-size="2040 1442">Temperature</a>
-     </div><a class="expand" href="cpu.webp" aria-label="Full screen · CPU &amp; GPU"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/cpu.webp" aria-current="true" data-alt="Mighty window · CPU &amp; GPU · Activity" data-size="2040 1442">Activity</a><a href="assets/cpu-2.webp" aria-current="false" data-alt="Mighty window · CPU &amp; GPU · Temperature" data-size="2040 1442">Temperature</a>
+     </div><a class="expand" href="assets/cpu.webp" aria-label="Full screen · CPU &amp; GPU"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="memory" aria-labelledby="heading-memory" data-index="2" style="--accent:#7050ee">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-memory.svg" alt="" width="52" height="52" decoding="async"><span>03 <b>/</b> Memory</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-memory.svg" alt="" width="52" height="52" decoding="async"><span>03 <b>/</b> Memory</span></div>
      <h2 id="heading-memory">Where did the RAM go?</h2>
      <p>Cached files can help your Mac run faster. Check memory pressure to see whether your apps actually need more room.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Break down app memory, compression, cached files and swap.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Choose Free up RAM in the menu bar. By default it clears Mighty’s own caches and reports the measured change.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Review and confirm any apps to quit or local models to unload. The amount recovered depends on current activity.</span></li></ul>
@@ -171,20 +171,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="memory.webp" class="preview" aria-label="Enlarge Memory">
-       <img src="memory.webp" loading="lazy" alt="Mighty window · Memory · Memory module" width="2040" height="1442" decoding="async">
+     <a href="assets/memory.webp" class="preview" aria-label="Enlarge Memory">
+       <img src="assets/memory.webp" loading="lazy" alt="Mighty window · Memory · Memory module" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Memory">
-      <a href="memory.webp" aria-current="true" data-alt="Mighty window · Memory · Memory module" data-size="2040 1442">Memory module</a><a href="memory-2.webp" aria-current="false" data-alt="Mighty window · Memory · Ring chart" data-size="2040 1442">Ring chart</a>
-     </div><a class="expand" href="memory.webp" aria-label="Full screen · Memory"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/memory.webp" aria-current="true" data-alt="Mighty window · Memory · Memory module" data-size="2040 1442">Memory module</a><a href="assets/memory-2.webp" aria-current="false" data-alt="Mighty window · Memory · Ring chart" data-size="2040 1442">Ring chart</a>
+     </div><a class="expand" href="assets/memory.webp" aria-label="Full screen · Memory"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="cooling" aria-labelledby="heading-cooling" data-index="3" style="--accent:#009693">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-cooling.svg" alt="" width="52" height="52" decoding="async"><span>04 <b>/</b> Cooling</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-cooling.svg" alt="" width="52" height="52" decoding="async"><span>04 <b>/</b> Cooling</span></div>
      <h2 id="heading-cooling">What made the fans spin up?</h2>
      <p>Compare chip temperature with the speed of each fan while your Mac handles a demanding task.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Follow sensor readings and fan speeds over time.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Let macOS manage cooling, choose a fixed speed or set a curve that responds to temperature.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Manual controls require a supported Mac with fans and an optional service approved by the owner.</span></li></ul>
@@ -192,20 +192,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="cooling.webp" class="preview" aria-label="Enlarge Cooling">
-       <img src="cooling.webp" loading="lazy" alt="Mighty window · Cooling · System" width="2040" height="1442" decoding="async">
+     <a href="assets/cooling.webp" class="preview" aria-label="Enlarge Cooling">
+       <img src="assets/cooling.webp" loading="lazy" alt="Mighty window · Cooling · System" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Cooling">
-      <a href="cooling.webp" aria-current="true" data-alt="Mighty window · Cooling · System" data-size="2040 1442">System</a><a href="cooling-2.webp" aria-current="false" data-alt="Mighty window · Cooling · Fan curve" data-size="2040 1442">Fan curve</a>
-     </div><a class="expand" href="cooling.webp" aria-label="Full screen · Cooling"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/cooling.webp" aria-current="true" data-alt="Mighty window · Cooling · System" data-size="2040 1442">System</a><a href="assets/cooling-2.webp" aria-current="false" data-alt="Mighty window · Cooling · Fan curve" data-size="2040 1442">Fan curve</a>
+     </div><a class="expand" href="assets/cooling.webp" aria-label="Full screen · Cooling"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="network" aria-labelledby="heading-network" data-index="4" style="--accent:#008cab">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-network.svg" alt="" width="52" height="52" decoding="async"><span>05 <b>/</b> Network</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-network.svg" alt="" width="52" height="52" decoding="async"><span>05 <b>/</b> Network</span></div>
      <h2 id="heading-network">Who’s using the bandwidth?</h2>
      <p>When a video call stutters, check your Wi-Fi signal first. Open Inspector to see which apps are moving data.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Test download speed, upload speed and latency. Look back at daily traffic.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Inspect active connections and totals by app. In this beta, App Firewall saves draft rules only and does not block traffic.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Find a network drive, connect with Finder and explore folder sizes on your NAS.</span></li></ul>
@@ -213,20 +213,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="network.webp" class="preview" aria-label="Enlarge Network">
-       <img src="network.webp" loading="lazy" alt="Mighty window · Network · Wi-Fi" width="2040" height="1479" decoding="async">
+     <a href="assets/network.webp" class="preview" aria-label="Enlarge Network">
+       <img src="assets/network.webp" loading="lazy" alt="Mighty window · Network · Wi-Fi" width="2040" height="1479" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Network">
-      <a href="network.webp" aria-current="true" data-alt="Mighty window · Network · Wi-Fi" data-size="2040 1479">Wi-Fi</a><a href="network-2.webp" aria-current="false" data-alt="Mighty window · Network · Traffic" data-size="2040 1442">Traffic</a>
-     </div><a class="expand" href="network.webp" aria-label="Full screen · Network"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/network.webp" aria-current="true" data-alt="Mighty window · Network · Wi-Fi" data-size="2040 1479">Wi-Fi</a><a href="assets/network-2.webp" aria-current="false" data-alt="Mighty window · Network · Traffic" data-size="2040 1442">Traffic</a>
+     </div><a class="expand" href="assets/network.webp" aria-label="Full screen · Network"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="bluetooth" aria-labelledby="heading-bluetooth" data-index="5" style="--accent:#4266f8">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"><span>06 <b>/</b> Bluetooth</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-bluetooth.svg" alt="" width="52" height="52" decoding="async"><span>06 <b>/</b> Bluetooth</span></div>
      <h2 id="heading-bluetooth">Ready for your next call?</h2>
      <p>Check your headphones before a meeting. See which accessories are connected now and which are already paired.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Read battery levels for accessories that share them with macOS.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Connect a device or disconnect headphones while keeping the pairing.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Find nearby devices and open Bluetooth settings to pair them.</span></li></ul>
@@ -234,20 +234,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="bluetooth.webp" class="preview" aria-label="Enlarge Bluetooth">
-       <img src="bluetooth.webp" loading="lazy" alt="Mighty window · Bluetooth · Devices" width="2040" height="1442" decoding="async">
+     <a href="assets/bluetooth.webp" class="preview" aria-label="Enlarge Bluetooth">
+       <img src="assets/bluetooth.webp" loading="lazy" alt="Mighty window · Bluetooth · Devices" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Bluetooth">
-      <a href="bluetooth.webp" aria-current="true" data-alt="Mighty window · Bluetooth · Devices" data-size="2040 1442">Devices</a><a href="bluetooth-2.webp" aria-current="false" data-alt="Mighty window · Bluetooth · Dark mode" data-size="2040 1442">Dark mode</a>
-     </div><a class="expand" href="bluetooth.webp" aria-label="Full screen · Bluetooth"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/bluetooth.webp" aria-current="true" data-alt="Mighty window · Bluetooth · Devices" data-size="2040 1442">Devices</a><a href="assets/bluetooth-2.webp" aria-current="false" data-alt="Mighty window · Bluetooth · Dark mode" data-size="2040 1442">Dark mode</a>
+     </div><a class="expand" href="assets/bluetooth.webp" aria-label="Full screen · Bluetooth"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="battery" aria-labelledby="heading-battery" data-index="6" style="--accent:#159958">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-battery.svg" alt="" width="52" height="52" decoding="async"><span>07 <b>/</b> Battery</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-battery.svg" alt="" width="52" height="52" decoding="async"><span>07 <b>/</b> Battery</span></div>
      <h2 id="heading-battery">How far did a charge take you?</h2>
      <p>Match the battery graph to the times you plugged in. See exactly when the battery drained fastest during the day.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check cycles, temperature and capacity relative to the original design.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Compare power from the adapter with the draw of your Mac when readings are available.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Set a charge limit on supported Macs with an optional service approved by the owner.</span></li></ul>
@@ -255,20 +255,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="battery.webp" class="preview" aria-label="Enlarge Battery">
-       <img src="battery.webp" loading="lazy" alt="Mighty window · Battery · Power" width="2040" height="1442" decoding="async">
+     <a href="assets/battery.webp" class="preview" aria-label="Enlarge Battery">
+       <img src="assets/battery.webp" loading="lazy" alt="Mighty window · Battery · Power" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Battery">
-      <a href="battery.webp" aria-current="true" data-alt="Mighty window · Battery · Power" data-size="2040 1442">Power</a><a href="battery-2.webp" aria-current="false" data-alt="Mighty window · Battery · Charge history" data-size="2040 1442">Charge history</a>
-     </div><a class="expand" href="battery.webp" aria-label="Full screen · Battery"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/battery.webp" aria-current="true" data-alt="Mighty window · Battery · Power" data-size="2040 1442">Power</a><a href="assets/battery-2.webp" aria-current="false" data-alt="Mighty window · Battery · Charge history" data-size="2040 1442">Charge history</a>
+     </div><a class="expand" href="assets/battery.webp" aria-label="Full screen · Battery"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="ai" aria-labelledby="heading-ai" data-index="7" style="--accent:#8145e2">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-ai.svg" alt="" width="52" height="52" decoding="async"><span>08 <b>/</b> AI Tools</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-ai.svg" alt="" width="52" height="52" decoding="async"><span>08 <b>/</b> AI Tools</span></div>
      <h2 id="heading-ai">Will your plan last the week?</h2>
      <p>Compare your remaining allowance with the time left before it resets. Get an alert when usage starts running ahead of plan.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check available Codex and Claude limits, estimated generation speed and token counts by day and project.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Inspect models loaded in LM Studio and confirm which ones to unload.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Optionally connect a supported chat client. Try asking how much memory is available on your Mac.</span></li></ul>
@@ -276,20 +276,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="ai.webp" class="preview" aria-label="Enlarge AI tools">
-       <img src="ai.webp" loading="lazy" alt="Mighty window · AI Tools · Cloud" width="2040" height="1479" decoding="async">
+     <a href="assets/ai.webp" class="preview" aria-label="Enlarge AI tools">
+       <img src="assets/ai.webp" loading="lazy" alt="Mighty window · AI Tools · Cloud" width="2040" height="1479" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · AI tools">
-      <a href="ai.webp" aria-current="true" data-alt="Mighty window · AI Tools · Cloud" data-size="2040 1479">Cloud</a><a href="ai-2.webp" aria-current="false" data-alt="Mighty window · AI Tools · Models" data-size="2040 1442">Models</a><a href="ai-3.webp" aria-current="false" data-alt="Mighty window · AI Tools · Chat" data-size="2040 1442">Chat</a>
-     </div><a class="expand" href="ai.webp" aria-label="Full screen · AI tools"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/ai.webp" aria-current="true" data-alt="Mighty window · AI Tools · Cloud" data-size="2040 1479">Cloud</a><a href="assets/ai-2.webp" aria-current="false" data-alt="Mighty window · AI Tools · Models" data-size="2040 1442">Models</a><a href="assets/ai-3.webp" aria-current="false" data-alt="Mighty window · AI Tools · Chat" data-size="2040 1442">Chat</a>
+     </div><a class="expand" href="assets/ai.webp" aria-label="Full screen · AI tools"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="storage" aria-labelledby="heading-storage" data-index="8" style="--accent:#0876f1">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-storage.svg" alt="" width="52" height="52" decoding="async"><span>09 <b>/</b> Storage</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-storage.svg" alt="" width="52" height="52" decoding="async"><span>09 <b>/</b> Storage</span></div>
      <h2 id="heading-storage">What filled the drive?</h2>
      <p>Open a drive or just one folder. The larger the segment, the more space it represents. Click it to go one level deeper.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Switch between rings, tiles and bars. Sort by size to find the biggest files.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Compare duplicate files by content and review your selection before removal.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Explore external drives and mounted network shares. Check disk health where supported.</span></li></ul>
@@ -297,20 +297,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="storage.webp" class="preview" aria-label="Enlarge Storage">
-       <img src="storage.webp" loading="lazy" alt="Mighty window · Storage · Disk map" width="2040" height="1479" decoding="async">
+     <a href="assets/storage.webp" class="preview" aria-label="Enlarge Storage">
+       <img src="assets/storage.webp" loading="lazy" alt="Mighty window · Storage · Disk map" width="2040" height="1479" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Storage">
-      <a href="storage.webp" aria-current="true" data-alt="Mighty window · Storage · Disk map" data-size="2040 1479">Disk map</a><a href="storage-2.webp" aria-current="false" data-alt="Mighty window · Storage · Drives" data-size="2040 1442">Drives</a>
-     </div><a class="expand" href="storage.webp" aria-label="Full screen · Storage"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/storage.webp" aria-current="true" data-alt="Mighty window · Storage · Disk map" data-size="2040 1479">Disk map</a><a href="assets/storage-2.webp" aria-current="false" data-alt="Mighty window · Storage · Drives" data-size="2040 1442">Drives</a>
+     </div><a class="expand" href="assets/storage.webp" aria-label="Full screen · Storage"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="care" aria-labelledby="heading-care" data-index="9" style="--accent:#009879">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-care.svg" alt="" width="52" height="52" decoding="async"><span>10 <b>/</b> Mac Care</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-care.svg" alt="" width="52" height="52" decoding="async"><span>10 <b>/</b> Mac Care</span></div>
      <h2 id="heading-care">Give the next project room.</h2>
      <p>Run a quick check before a large download. See how much space is left and which folders are available for inspection.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Review Spotlight indexing, login items and background tasks.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Locate old app caches and local caches from Mail and Thunderbird.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Review individual files before moving anything to the trash. A scan alone never deletes files.</span></li></ul>
@@ -318,20 +318,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="care.webp" class="preview" aria-label="Enlarge Mac Care">
-       <img src="care.webp" loading="lazy" alt="Mighty window · Mac Care · Quick check" width="2040" height="1442" decoding="async">
+     <a href="assets/care.webp" class="preview" aria-label="Enlarge Mac Care">
+       <img src="assets/care.webp" loading="lazy" alt="Mighty window · Mac Care · Quick check" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Mac Care">
-      <a href="care.webp" aria-current="true" data-alt="Mighty window · Mac Care · Quick check" data-size="2040 1442">Quick check</a><a href="care-2.webp" aria-current="false" data-alt="Mighty window · Mac Care · Dark mode" data-size="2040 1442">Dark mode</a>
-     </div><a class="expand" href="care.webp" aria-label="Full screen · Mac Care"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/care.webp" aria-current="true" data-alt="Mighty window · Mac Care · Quick check" data-size="2040 1442">Quick check</a><a href="assets/care-2.webp" aria-current="false" data-alt="Mighty window · Mac Care · Dark mode" data-size="2040 1442">Dark mode</a>
+     </div><a class="expand" href="assets/care.webp" aria-label="Full screen · Mac Care"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="apps" aria-labelledby="heading-apps" data-index="10" style="--accent:#7050ed">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-apps.svg" alt="" width="52" height="52" decoding="async"><span>11 <b>/</b> Applications</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-apps.svg" alt="" width="52" height="52" decoding="async"><span>11 <b>/</b> Applications</span></div>
      <h2 id="heading-apps">What will an app leave behind?</h2>
      <p>See the app and its supporting files separately. Decide whether to keep your settings for a future reinstall.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Search your applications by name and sort them by size.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check for leftovers, extensions and available updates.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Review the exact file list before uninstalling. Personal data is left in place by default.</span></li></ul>
@@ -339,20 +339,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="apps.webp" class="preview" aria-label="Enlarge Applications">
-       <img src="apps.webp" loading="lazy" alt="Mighty window · Applications · Installed" width="2040" height="1479" decoding="async">
+     <a href="assets/apps.webp" class="preview" aria-label="Enlarge Applications">
+       <img src="assets/apps.webp" loading="lazy" alt="Mighty window · Applications · Installed" width="2040" height="1479" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Applications">
-      <a href="apps.webp" aria-current="true" data-alt="Mighty window · Applications · Installed" data-size="2040 1479">Installed</a><a href="apps-2.webp" aria-current="false" data-alt="Mighty window · Applications · Dark mode" data-size="2040 1479">Dark mode</a>
-     </div><a class="expand" href="apps.webp" aria-label="Full screen · Applications"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/apps.webp" aria-current="true" data-alt="Mighty window · Applications · Installed" data-size="2040 1479">Installed</a><a href="assets/apps-2.webp" aria-current="false" data-alt="Mighty window · Applications · Dark mode" data-size="2040 1479">Dark mode</a>
+     </div><a class="expand" href="assets/apps.webp" aria-label="Full screen · Applications"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="benchmarks" aria-labelledby="heading-benchmarks" data-index="11" style="--accent:#dc6219">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"><span>12 <b>/</b> Benchmarks</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-benchmarks.svg" alt="" width="52" height="52" decoding="async"><span>12 <b>/</b> Benchmarks</span></div>
      <h2 id="heading-benchmarks">Did that change help?</h2>
      <p>Run the same test before and after adjusting a setting. Keep your power source and background workload consistent for a fair comparison.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Test CPU, GPU, memory, storage or your internet connection.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Check available sensors and revisit past runs in your history.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Compare two results and save a report as a PDF.</span></li></ul>
@@ -360,20 +360,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="benchmarks.webp" class="preview" aria-label="Enlarge Benchmarks">
-       <img src="benchmarks.webp" loading="lazy" alt="Mighty window · Benchmarks · Processor" width="2040" height="1442" decoding="async">
+     <a href="assets/benchmarks.webp" class="preview" aria-label="Enlarge Benchmarks">
+       <img src="assets/benchmarks.webp" loading="lazy" alt="Mighty window · Benchmarks · Processor" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Benchmarks">
-      <a href="benchmarks.webp" aria-current="true" data-alt="Mighty window · Benchmarks · Processor" data-size="2040 1442">Processor</a><a href="benchmarks-2.webp" aria-current="false" data-alt="Mighty window · Benchmarks · Sensors" data-size="2040 1442">Sensors</a>
-     </div><a class="expand" href="benchmarks.webp" aria-label="Full screen · Benchmarks"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/benchmarks.webp" aria-current="true" data-alt="Mighty window · Benchmarks · Processor" data-size="2040 1442">Processor</a><a href="assets/benchmarks-2.webp" aria-current="false" data-alt="Mighty window · Benchmarks · Sensors" data-size="2040 1442">Sensors</a>
+     </div><a class="expand" href="assets/benchmarks.webp" aria-label="Full screen · Benchmarks"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="menu" aria-labelledby="heading-menu" data-index="12" style="--accent:#597287">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-menu.svg" alt="" width="52" height="52" decoding="async"><span>13 <b>/</b> Menu Bar</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-menu.svg" alt="" width="52" height="52" decoding="async"><span>13 <b>/</b> Menu Bar</span></div>
      <h2 id="heading-menu">Keep the right numbers in sight.</h2>
      <p>Choose the readings you want beside the clock. Select one to see details without leaving the app you’re working in.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Reorder the indicators, choose their format and adjust panel transparency.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Turn on Live Island for power changes, connections and AI activity.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>On macOS 14.2 or later, playback detection uses activity from supported players and browsers. It never records the audio.</span></li></ul>
@@ -381,20 +381,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="menu.webp" class="preview" aria-label="Enlarge Menu bar">
-       <img src="menu.webp" loading="lazy" alt="Mighty window · Menu Bar · Live Island" width="2040" height="1442" decoding="async">
+     <a href="assets/menu.webp" class="preview" aria-label="Enlarge Menu bar">
+       <img src="assets/menu.webp" loading="lazy" alt="Mighty window · Menu Bar · Live Island" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Menu bar">
-      <a href="menu.webp" aria-current="true" data-alt="Mighty window · Menu Bar · Live Island" data-size="2040 1442">Live Island</a><a href="menu-2.webp" aria-current="false" data-alt="Mighty window · Menu Bar · Indicators" data-size="2040 1442">Indicators</a><a href="menu-3.webp" aria-current="false" data-alt="Mighty window · Menu Bar · Appearance" data-size="2040 1442">Appearance</a>
-     </div><a class="expand" href="menu.webp" aria-label="Full screen · Menu bar"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/menu.webp" aria-current="true" data-alt="Mighty window · Menu Bar · Live Island" data-size="2040 1442">Live Island</a><a href="assets/menu-2.webp" aria-current="false" data-alt="Mighty window · Menu Bar · Indicators" data-size="2040 1442">Indicators</a><a href="assets/menu-3.webp" aria-current="false" data-alt="Mighty window · Menu Bar · Appearance" data-size="2040 1442">Appearance</a>
+     </div><a class="expand" href="assets/menu.webp" aria-label="Full screen · Menu bar"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="displays" aria-labelledby="heading-displays" data-index="13" style="--accent:#5451ed">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-displays.svg" alt="" width="52" height="52" decoding="async"><span>14 <b>/</b> Displays</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-displays.svg" alt="" width="52" height="52" decoding="async"><span>14 <b>/</b> Displays</span></div>
      <h2 id="heading-displays">Two screens, one desktop.</h2>
      <p>Put a monitor to the left of your MacBook? Move it to the same spot in the diagram so the pointer crosses the right edge.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Pick a resolution, pixel density and refresh rate offered by macOS.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Save brightness presets or schedule changes for compatible displays.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Try the Star Flight and Afterglow screensavers. Live desktop previews require Screen Recording permission.</span></li></ul>
@@ -402,20 +402,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="displays.webp" class="preview" aria-label="Enlarge Displays">
-       <img src="displays.webp" loading="lazy" alt="Mighty window · Displays · Arrangement" width="2040" height="1442" decoding="async">
+     <a href="assets/displays.webp" class="preview" aria-label="Enlarge Displays">
+       <img src="assets/displays.webp" loading="lazy" alt="Mighty window · Displays · Arrangement" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Displays">
-      <a href="displays.webp" aria-current="true" data-alt="Mighty window · Displays · Arrangement" data-size="2040 1442">Arrangement</a><a href="displays-2.webp" aria-current="false" data-alt="Mighty window · Displays · Screensavers" data-size="2040 1479">Screensavers</a>
-     </div><a class="expand" href="displays.webp" aria-label="Full screen · Displays"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/displays.webp" aria-current="true" data-alt="Mighty window · Displays · Arrangement" data-size="2040 1442">Arrangement</a><a href="assets/displays-2.webp" aria-current="false" data-alt="Mighty window · Displays · Screensavers" data-size="2040 1479">Screensavers</a>
+     </div><a class="expand" href="assets/displays.webp" aria-label="Full screen · Displays"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="windows" aria-labelledby="heading-windows" data-index="14" style="--accent:#0071e7">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-windows.svg" alt="" width="52" height="52" decoding="async"><span>15 <b>/</b> Windows</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-windows.svg" alt="" width="52" height="52" decoding="async"><span>15 <b>/</b> Windows</span></div>
      <h2 id="heading-windows">Draft on the left. Research on the right.</h2>
      <p>Drag a window to the edge of the screen. A highlight shows where it will land before you let go.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Choose halves, quarters, thirds, fill or center.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Preview a position on the MacBook model. Adjust spacing and keyboard shortcuts.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Save a layout to reuse later. Moving windows from other apps requires Accessibility permission.</span></li></ul>
@@ -423,20 +423,20 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="windows.webp" class="preview" aria-label="Enlarge Windows">
-       <img src="windows.webp" loading="lazy" alt="Mighty window · Windows · Snapping" width="2040" height="1442" decoding="async">
+     <a href="assets/windows.webp" class="preview" aria-label="Enlarge Windows">
+       <img src="assets/windows.webp" loading="lazy" alt="Mighty window · Windows · Snapping" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Windows">
-      <a href="windows.webp" aria-current="true" data-alt="Mighty window · Windows · Snapping" data-size="2040 1442">Snapping</a><a href="windows-2.webp" aria-current="false" data-alt="Mighty window · Windows · Shortcuts" data-size="2040 1442">Shortcuts</a>
-     </div><a class="expand" href="windows.webp" aria-label="Full screen · Windows"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/windows.webp" aria-current="true" data-alt="Mighty window · Windows · Snapping" data-size="2040 1442">Snapping</a><a href="assets/windows-2.webp" aria-current="false" data-alt="Mighty window · Windows · Shortcuts" data-size="2040 1442">Shortcuts</a>
+     </div><a class="expand" href="assets/windows.webp" aria-label="Full screen · Windows"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
 <article class="chapter" id="clipboard" aria-labelledby="heading-clipboard" data-index="15" style="--accent:#d9630e">
    <div class="wrap spread">
     <div class="story">
-     <div class="byline"><img class="app-icon" src="icon-clipboard.svg" alt="" width="52" height="52" decoding="async"><span>16 <b>/</b> Clipboard</span></div>
+     <div class="byline"><img class="app-icon" src="assets/icon-clipboard.svg" alt="" width="52" height="52" decoding="async"><span>16 <b>/</b> Clipboard</span></div>
      <h2 id="heading-clipboard">Recover the copy before last.</h2>
      <p>Turn on clipboard history to revisit text, images and file references. History is off by default.</p>
      <ul><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Search by text, filter by type and pin items you use often.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Copy plain text without formatting and exclude individual apps.</span></li><li><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Regular history stays in memory. Optionally save encrypted favorites on this Mac.</span></li></ul>
@@ -444,13 +444,13 @@
     </div>
     <figure class="gallery">
      <div class="aura"></div>
-     <a href="clipboard.webp" class="preview" aria-label="Enlarge Clipboard">
-       <img src="clipboard.webp" loading="lazy" alt="Mighty window · Clipboard · History" width="2040" height="1442" decoding="async">
+     <a href="assets/clipboard.webp" class="preview" aria-label="Enlarge Clipboard">
+       <img src="assets/clipboard.webp" loading="lazy" alt="Mighty window · Clipboard · History" width="2040" height="1442" decoding="async">
        <span class="preview-icon"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="m21 3-7 7"/><path d="m3 21 7-7"/><path d="M9 21H3v-6"/></svg></span>
      </a>
      <figcaption><div role="group" class="choices" aria-label="Screenshots · Clipboard">
-      <a href="clipboard.webp" aria-current="true" data-alt="Mighty window · Clipboard · History" data-size="2040 1442">History</a><a href="clipboard-2.webp" aria-current="false" data-alt="Mighty window · Clipboard · Settings" data-size="2040 1442">Settings</a>
-     </div><a class="expand" href="clipboard.webp" aria-label="Full screen · Clipboard"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
+      <a href="assets/clipboard.webp" aria-current="true" data-alt="Mighty window · Clipboard · History" data-size="2040 1442">History</a><a href="assets/clipboard-2.webp" aria-current="false" data-alt="Mighty window · Clipboard · Settings" data-size="2040 1442">Settings</a>
+     </div><a class="expand" href="assets/clipboard.webp" aria-label="Full screen · Clipboard"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" x2="16.65" y1="21" y2="16.65"/><line x1="11" x2="11" y1="8" y2="14"/><line x1="8" x2="14" y1="11" y2="11"/></svg> <span>Zoom in</span></a></figcaption>
     </figure>
    </div>
   </article>
@@ -471,7 +471,7 @@
      <a class="more" href="https://github.com/yemelinart/Mighty/releases/tag/v0.9.2"><svg class="icon " viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.49c-2.23.48-2.7-.95-2.7-.95-.37-.93-.9-1.17-.9-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.71 1.23 1.87.87 2.33.66.07-.51.28-.86.51-1.06-1.78-.2-3.65-.89-3.65-3.96 0-.88.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.13 0 0 .67-.22 2.2.82A7.64 7.64 0 0 1 8 3.85c.68 0 1.37.09 2.01.27 1.53-1.04 2.2-.82 2.2-.82.43 1.11.16 1.93.08 2.13.51.56.82 1.27.82 2.15 0 3.08-1.88 3.76-3.67 3.96.29.25.55.74.55 1.49v2.18c0 .21.14.46.55.38A8 8 0 0 0 8 0Z"/></svg> GitHub <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg></a></div>
    </div>
    <div class="setup">
-    <img src="setup-en.webp" alt="Mighty Quick Setup with optional permissions" width="1236" height="1096" loading="lazy">
+    <img src="assets/setup-en.webp" alt="Mighty Quick Setup with optional permissions" width="1236" height="1096" loading="lazy">
    </div>
   </div>
  </section>

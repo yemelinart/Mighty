@@ -194,7 +194,7 @@ function project(pose,zoom,orbit){
 }
 function loadPlate(surface,ink){
   const img=new Image();
-  img.src='plate-'+surface+(ink?'-ink':'')+'.webp';
+  img.src='assets/plate-'+surface+(ink?'-ink':'')+'.webp';
   return img.decode().then(()=>img);
 }
 

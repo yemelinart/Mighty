@@ -43,4 +43,4 @@ The tour uses example readings. The website cannot see your Mac’s sensors, pro
 
 This repository hosts the public website. Installable apps are attached to [Releases](https://github.com/yemelinart/Mighty/releases). GitHub’s automatic source archives contain repository files only. The native app source is private.
 
-Website graphics use [Lucide](Lucide-LICENSE.txt) icons and product illustrations rendered with [Three.js](Three-LICENSE.txt).
+Website icons use [Lucide](assets/Lucide-LICENSE.txt). Product illustrations were rendered with [Three.js](assets/Three-LICENSE.txt). The linked licenses apply only to those third-party components.

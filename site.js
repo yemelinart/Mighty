@@ -244,7 +244,7 @@ function fallback(){
 }
 function showPoster(){
   const button=buttons.find(b=>b.dataset.pose===pose);
-  poster.src='model-'+pose+'.webp';
+  poster.src='assets/model-'+pose+'.webp';
   poster.alt=(ru?'Модель MacBook — ':'MacBook illustration — ')+button.title;
 }
 function updateVisibility(){
