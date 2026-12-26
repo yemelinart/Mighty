@@ -8,7 +8,9 @@ Find out why your Mac is getting hot, where the disk space went or which process
 
 ## Download the beta
 
-**[Mighty 0.9.2 · Build 21](https://github.com/yemelinart/Mighty/releases/tag/v0.9.2)** includes both editions in a single disk image for Apple silicon and Intel.
+**[Mighty 0.9.3 · Build 22](https://yemelinart.github.io/Mighty/#install)** includes both editions in a single disk image for Apple silicon and Intel.
+
+Review up to seven days of local app history. Select a time on the CPU chart, compare average and peak RAM in Memory, or sort Network history by sent and received bytes. Storage now shows free space as a percentage alongside the available capacity.
 
 | Your Mac | App to install | What you get |
 | --- | --- | --- |
@@ -18,7 +20,7 @@ Find out why your Mac is getting hot, where the disk space went or which process
 > [!IMPORTANT]
 > This beta has an ad hoc signature. It has no Developer ID signature or Apple notarization. macOS may block it. If you see a warning about damage or malware, stop. Read the [installation guide](https://yemelinart.github.io/Mighty/#install) before upgrading an existing copy.
 
-[Download DMG · 24.7 MB](https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-0.9.2-macOS-universal.dmg) · [Setup guide · EN / RU · PDF](https://github.com/yemelinart/Mighty/releases/download/v0.9.2/Mighty-Install-RU-EN.pdf) · [SHA-256](https://github.com/yemelinart/Mighty/releases/download/v0.9.2/SHA256SUMS.txt)
+[Download DMG · 25.4 MB](https://yemelinart.github.io/Mighty/downloads/v0.9.3/Mighty-0.9.3-macOS-universal.dmg) · [Setup guide · EN / RU · PDF](https://yemelinart.github.io/Mighty/downloads/v0.9.3/Mighty-Install-RU-EN.pdf) · [SHA-256](https://yemelinart.github.io/Mighty/downloads/v0.9.3/SHA256SUMS.txt)
 
 ## Take a closer look
 
@@ -35,12 +37,12 @@ The tour uses example readings. The website cannot see your Mac’s sensors, pro
 
 ### По-русски
 
-[Откройте сайт](https://yemelinart.github.io/Mighty/ru.html), [выберите инструмент](https://yemelinart.github.io/Mighty/ru.html#tools) или [посмотрите все 16 по порядку](https://yemelinart.github.io/Mighty/ru.html#dashboard). Для установки скачайте файл DMG из раздела Releases. В него входят Mighty для macOS 14 и новее и Mighty Classic с базовым мониторингом для macOS 10.13–13.
+[Откройте сайт](https://yemelinart.github.io/Mighty/ru.html), [выберите инструмент](https://yemelinart.github.io/Mighty/ru.html#tools) или [посмотрите все 16 по порядку](https://yemelinart.github.io/Mighty/ru.html#dashboard). Для установки скачайте файл DMG [со страницы загрузки](https://yemelinart.github.io/Mighty/ru.html#install). В него входят Mighty для macOS 14 и новее и Mighty Classic с базовым мониторингом для macOS 10.13–13.
 
 У бета-версии нет подписи Developer ID и нотариализации Apple. macOS может заблокировать запуск. Перед установкой или обновлением прочитайте [инструкцию на русском](https://yemelinart.github.io/Mighty/ru.html#install).
 
 ---
 
-This repository hosts the public website. Installable apps are attached to [Releases](https://github.com/yemelinart/Mighty/releases). GitHub’s automatic source archives contain repository files only. The native app source is private.
+This repository hosts the public website. Download the current DMG from [the website](https://yemelinart.github.io/Mighty/#install). Earlier builds are in [Releases](https://github.com/yemelinart/Mighty/releases). The native app source is private.
 
 Website icons use [Lucide](assets/Lucide-LICENSE.txt). Product illustrations were rendered with [Three.js](assets/Three-LICENSE.txt). The linked licenses apply only to those third-party components.
